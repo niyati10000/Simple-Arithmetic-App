@@ -2,7 +2,7 @@
 
 A clean and simple calculator application designed to teach the basics of Android **Input Handling** and **Event Listeners**.
 
-## 📱 Project Overview
+## Project Overview
 
 This app takes two numbers as input and allows the user to perform four basic mathematical operations. The result is displayed instantly at the bottom of the screen.
 
