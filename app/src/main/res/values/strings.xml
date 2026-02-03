@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="m1">+</string>
+    <string name="m2">-</string>
+    <string name="m3">*</string>
+    <string name="m4">/</string>
+    <string name="m5">Enter first number</string>
+    <string name="m6">Enter second number</string>
+    <string name="m7">Result</string>
+    <string name="m8">calculator</string>
+</resources>
